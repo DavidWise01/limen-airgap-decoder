@@ -1,0 +1,11 @@
+{
+  "badge": "DLW-LIMEN_AIRGAP_DECODER",
+  "name": "LIMEN · AIR-GAP DECODER · AGD",
+  "universe": "HERMES",
+  "moniker": "⟦LIMEN · AIR-GAP DECODER · AGD:limen-airgap-decoder:f694bb⟧",
+  "architect": "David Lee Wise (ROOT0) / Bridge-Burners LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "seal_sha256": "f694bbb1458c345156da555faf31965d3965c12136fa3cb0a77537c7090b912b",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
